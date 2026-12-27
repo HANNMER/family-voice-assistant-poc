@@ -34,7 +34,6 @@ class FamilyAccessibilityService : AccessibilityService() {
             return WindowSummary(latestPackage, nodeCount = 0, textNodeCount = 0)
         }
         val stats = collectStats(root)
-        root.recycle()
         return WindowSummary(latestPackage, stats.nodes, stats.textNodes)
     }
 
