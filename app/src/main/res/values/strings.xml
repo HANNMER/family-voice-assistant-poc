@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">家庭语音助手</string>
+    <string name="accessibility_service_description">在用户明确操作后读取当前界面状态，帮助执行有限的手机操作。</string>
+</resources>
